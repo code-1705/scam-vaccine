@@ -32,12 +32,13 @@ function parseArgs(argv: string[]): { force: boolean; onlyScenario: string | nul
   return { force, onlyScenario };
 }
 
-function isRateLimitError(error: unknown): boolean {
+function isRetryableError(error: unknown): boolean {
   if (!error || typeof error !== "object") return false;
+  const message = error instanceof Error ? error.message : String(error);
+  if (/per day/i.test(message)) return false;
   const status = (error as { status?: unknown; code?: unknown }).status ?? (error as { code?: unknown }).code;
   if (status === 429 || status === "RESOURCE_EXHAUSTED") return true;
-  const message = error instanceof Error ? error.message : String(error);
-  return /\b429\b|rate.?limit|quota|resource.?exhausted/i.test(message);
+  return /\b429\b|rate.?limit|quota|resource.?exhausted|unusable|fetch failed|econnreset|etimedout/i.test(message);
 }
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -71,9 +72,9 @@ async function synthesizeToWav(ai: GoogleGenAI, text: string): Promise<Buffer> {
       }
       return Buffer.from(base64Audio, "base64");
     } catch (error) {
-      if (!isRateLimitError(error) || attempt === MAX_RETRIES) throw error;
+      if (!isRetryableError(error) || attempt === MAX_RETRIES) throw error;
       const waitMs = BASE_RETRY_MS * 2 ** attempt;
-      console.log(`  rate limited, waiting ${Math.round(waitMs / 1000)}s (retry ${attempt + 1}/${MAX_RETRIES})...`);
+      console.log(`  retrying after transient error in ${Math.round(waitMs / 1000)}s (retry ${attempt + 1}/${MAX_RETRIES})...`);
       await sleep(waitMs);
     }
   }

@@ -5,7 +5,7 @@
 [![CodeSolstice 2026](https://img.shields.io/badge/CodeSolstice_2026-Trust_Issues-0f766e?style=flat-square)](#)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-scam--vaccine.vercel.app-2563eb?style=flat-square)](https://scam-vaccine.vercel.app)
 [![Bilingual](https://img.shields.io/badge/Language-Hindi_%7C_English-f59e0b?style=flat-square)](#what-it-does)
-[![Zero Keys Required](https://img.shields.io/badge/Runs_Offline--Ready-No_API_Keys_Needed-16a34a?style=flat-square)](#run-it-locally)
+[![Zero Keys Required](https://img.shields.io/badge/Runs-Without_API_Keys-16a34a?style=flat-square)](#run-it-locally)
 [![Automated Tests](https://img.shields.io/badge/Tests-311_Passing-15803d?style=flat-square)](#testing--validation)
 
 **[Try the live app](https://scam-vaccine.vercel.app)** · **[Who did what & AI disclosure](CONTRIBUTIONS.md)** · **[Testing notes](docs/testing.md)**
@@ -54,12 +54,14 @@ Phone and messaging scams in India—digital arrest threats, fake KYC freezes, u
 
 **11 bilingual scenarios** (**8 scams** and **3 genuine contacts** across **6 calls** and **5 chats**). Individual outcomes are intentionally not listed here so you can try them without spoilers.
 
-| Family | Channels | Mix | Common tactics practiced |
-|---|---|---|---|
-| **Digital Arrest** | Video call | 2 scams | Authority, fear, secrecy, urgency, money request |
-| **Bank KYC** | Chat | 2 scams + 1 genuine | Urgency, data request, link/app pressure vs. safe verification |
-| **Card Alerts** | Phone call | 1 scam + 1 genuine | Verification vs. phishing for sensitive details |
-| **Urgent Transfers & Relatives** | Phone call & Chat | 3 scams + 1 genuine | Guilt, fear, urgency, money request vs. legitimate calls |
+| Family | Channels | Stories |
+|---|---|---|
+| **Digital Arrest** | Video call | 2 |
+| **Bank KYC** | Chat | 3 |
+| **Card Alerts** | Phone call | 2 |
+| **Urgent Transfers & Relatives** | Phone call & Chat | 4 |
+
+Across the library, the scams use authority, fear, urgency, secrecy, guilt, money requests, requests for private details, and link or app pressure.
 
 All banks, callers, numbers, and links are strictly fictional (e.g., *Neelgagan Gramin Bank*).
 

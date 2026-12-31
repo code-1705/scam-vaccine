@@ -13,11 +13,11 @@ Team codeHack, CodeSolstice 2026. This note comes from our merged [pull requests
 
 | Tool | Used for |
 |---|---|
-| Claude Code | Code, tests, wording and research for Vanssh's part, and drafts of the first README, this note, the slides and the video script |
+| Claude Code | Code, tests, wording and research for Vanssh's part, and drafts of the first README, this note, the slides, the video script and the demo video |
 | ChatGPT | Code for Garima's screens |
 | Antigravity | Code and tests for Arya's and Ankit's parts, and the expanded README |
-| Kokoro | Backup recordings of the callers |
-| Cartesia | Recordings of the callers' first lines and of the helper |
+| Kokoro | Backup recordings of the callers, and the narrator in the demo video |
+| Cartesia | Recordings of the callers' first lines and of the helper, and the parent's voice in the demo video |
 
 ## AI inside the app
 

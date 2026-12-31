@@ -8,7 +8,7 @@
 [![Zero Keys Required](https://img.shields.io/badge/Runs-Without_API_Keys-16a34a?style=flat-square)](#run-it-locally)
 [![Automated Tests](https://img.shields.io/badge/Tests-311_Passing-15803d?style=flat-square)](#testing--validation)
 
-**[Try the live app](https://scam-vaccine.vercel.app)** · **[Who did what & AI disclosure](CONTRIBUTIONS.md)** · **[Presentation](docs/Scam-Vaccine-Presentation.pdf)** ([PowerPoint](docs/Scam-Vaccine-Presentation.pptx)) · **[Testing notes](docs/testing.md)**
+**[Try the live app](https://scam-vaccine.vercel.app)** · **[Watch the demo video](https://drive.google.com/file/d/1pyoz8FYzSdfVD1Xnv2tA_jMmZ_6rvaOB/view)** · **[Who did what & AI disclosure](CONTRIBUTIONS.md)** · **[Presentation](docs/Scam-Vaccine-Presentation.pdf)** ([PowerPoint](docs/Scam-Vaccine-Presentation.pptx)) · **[Testing notes](docs/testing.md)**
 
 Built by **Team codeHack** for **CodeSolstice 2026** — Theme: **Trust Issues**.
 
